@@ -136,6 +136,7 @@ vec[0,0 : 4,3] "F" -comp | red
 dim[0,-0.6 : 4,-0.6] -below
 ```
 ````
+<img  alt="FreeBody-2026-12-06T15-13-28" src="https://github.com/user-attachments/assets/5aa16506-2af0-4816-9dbf-5b592da54105" />
 
 ````markdown
 ```graph
@@ -148,11 +149,17 @@ z = sin(x) * cos(y) {-4<x<4, -4<y<4} | blue
 
 ````markdown
 ```graph
-[700x380], z-6, 3d
-icosahedron[3] -fill | purple
+[700x480], z-5, 3d, nogrid, nonumber, noxyaxis
+# --- UPPER FACETED CRYSTAL CROWN ---
+z = 4.0 - 1.35 * (abs(x + 0.25*y) + abs(0.85*y - 0.35*x) + 0.5*abs(abs(x + 0.25*y) - abs(0.85*y - 0.35*x))) {-2.1<x<2.1, -2.1<y<2.1} | #9333ea-1
+
+# --- LOWER INVERTED CRYSTAL POINT ---
+z = -3.4 + 1.55 * (abs(x + 0.25*y) + abs(0.85*y - 0.35*x) + 0.5*abs(abs(x + 0.25*y) - abs(0.85*y - 0.35*x))) {-1.8<x<1.8, -1.8<y<1.8} | #4c1d95-1
 ```
 ````
-<img  alt="FreeBody-2026-12-06T15-13-28" src="https://github.com/user-attachments/assets/5aa16506-2af0-4816-9dbf-5b592da54105" />
+<img width="1313" height="900" alt="FreeBody-2026-12-06T15-51-15" src="https://github.com/user-attachments/assets/ab4a0ec1-ae2f-43de-907c-e29ffe3c0a16" />
+
+
 
 ### Structures
 ````markdown
