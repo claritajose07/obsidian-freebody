@@ -43,7 +43,7 @@ pline[-1.5,0,"":cos(b)-1.5,sin(b):a,sin(b)] | gray-dash-0
 dim[0,-2 : a,-2]
 ```
 ````
-<img width="1313" height="656" alt="FreeBody-2026-12-06T07-09-16" src="https://github.com/user-attachments/assets/f17a5aec-0ab1-4d0e-aa0a-6a49a2374faf" />
+<img  alt="FreeBody-2026-12-06T07-09-16" src="https://github.com/user-attachments/assets/f17a5aec-0ab1-4d0e-aa0a-6a49a2374faf" />
 
 
 ### 2. Continuous Beam Analysis — SFD, BMD, Deflection & Moving Loads (`beamload[...]`)
