@@ -57,7 +57,7 @@ moving[P1(35, 0), P2(145, 4.3), P3(145, 8.6)]
 ```
 ````
 
-<img width="1313" height="825" alt="FreeBody-2026-12-06T14-59-17" src="https://github.com/user-attachments/assets/da9b2edf-b96e-4179-82fa-2b204a3d16fa" />
+<img alt="FreeBody-2026-12-06T14-59-17" src="https://github.com/user-attachments/assets/da9b2edf-b96e-4179-82fa-2b204a3d16fa" />
 
 ### 3. 2D Trusses & Rigid Frames (`truss[...]` / `frame[...]`)
 ````markdown
@@ -71,7 +71,7 @@ load[P(J2, 30), P(J3, 30)]
 ```
 ````
 *(Tip: Click the top-right **Truss / Frame** pill or replace `truss[...]` with `frame[E=200000, A=4500, I=85000000]` to analyze rigid frames with tension-side bending moment diagrams!)*
-<img width="1313" height="713" alt="FreeBody-2026-12-06T15-10-22" src="https://github.com/user-attachments/assets/4951a1d3-48ec-44eb-a5f3-174bd506a4ae" />
+<img  alt="FreeBody-2026-12-06T15-10-22" src="https://github.com/user-attachments/assets/4951a1d3-48ec-44eb-a5f3-174bd506a4ae" />
 
 
 ### 4. NSCP 2015 Reinforced Concrete — Beam, Column & Footing
@@ -95,7 +95,7 @@ col[450, 450, 3000, 3, 3, 20, 10, 150, 40, fc=28, fy=415, Pu=1850, Mu=210] -fill
 footing[2400, 2400, 450, 400, 400, 600, 16, 150, 75, fc=21, fy=415, PD=650, PL=420, MD=45, ML=30, qa=180, Df=1.5] -fill | blue
 ```
 ````
-<img width="1313" height="713" alt="FreeBody-2026-12-06T15-11-33" src="https://github.com/user-attachments/assets/8e8683d8-3ee5-4849-b70b-95c617616f83" />
+<img  alt="FreeBody-2026-12-06T15-11-33" src="https://github.com/user-attachments/assets/8e8683d8-3ee5-4849-b70b-95c617616f83" />
 
 
 ### 5. Structural Steel — Roof Purlins & Eccentric Connections (`purlin[...]`, `conn[...]`)
@@ -112,7 +112,7 @@ purlin[200, 75, 2.5, Fy=248, L=6000, s=1000, slope=18.435, sagrods=2, loads="1.7
 conn[rows=2, cols=3, pitch=80, gage=80, db=22, Fv=69, loads="50@220@120@-105"] -bolted | blue
 ```
 ````
-<img width="1313" height="675" alt="FreeBody-2026-12-06T15-12-01" src="https://github.com/user-attachments/assets/a24627d1-25da-4290-9b0c-37035053b49f" />
+<img  alt="FreeBody-2026-12-06T15-12-01" src="https://github.com/user-attachments/assets/a24627d1-25da-4290-9b0c-37035053b49f" />
 
 
 ### 6. Hydraulics — Rotating Fluid Vessel (`vessel[...]`)
@@ -122,7 +122,7 @@ conn[rows=2, cols=3, pitch=80, gage=80, db=22, Fv=69, loads="50@220@120@-105"] -
 vessel[D=1.2, H=2.0, h0=1.5, rpm=120, sg=1.0] -open | blue
 ```
 ````
-<img width="875" height="475" alt="FreeBody-2026-12-06T15-12-43" src="https://github.com/user-attachments/assets/de86ca5d-1126-4e45-ac39-79395ab4d978" />
+<img  alt="FreeBody-2026-12-06T15-12-43" src="https://github.com/user-attachments/assets/de86ca5d-1126-4e45-ac39-79395ab4d978" />
 
 
 ### 7. Geometry, Vectors, Polar & 3D Surfaces / Solids
@@ -142,7 +142,7 @@ dim[0,-0.6 : 4,-0.6] -below
 z = sin(x) * cos(y) {-4<x<4, -4<y<4} | blue
 ```
 ````
-<img width="1313" height="713" alt="FreeBody-2026-12-06T15-22-28" src="https://github.com/user-attachments/assets/ef0d4965-1d28-4f72-b4f3-26fb7afba426" />
+<img  alt="FreeBody-2026-12-06T15-22-28" src="https://github.com/user-attachments/assets/ef0d4965-1d28-4f72-b4f3-26fb7afba426" />
 
 
 ````markdown
@@ -151,7 +151,7 @@ z = sin(x) * cos(y) {-4<x<4, -4<y<4} | blue
 icosahedron[3] -fill | purple
 ```
 ````
-<img width="1313" height="656" alt="FreeBody-2026-12-06T15-13-28" src="https://github.com/user-attachments/assets/5aa16506-2af0-4816-9dbf-5b592da54105" />
+<img  alt="FreeBody-2026-12-06T15-13-28" src="https://github.com/user-attachments/assets/5aa16506-2af0-4816-9dbf-5b592da54105" />
 
 ### Structures
 ````markdown
@@ -205,7 +205,7 @@ sphere[9.4, -4.6, 0.55, 0.62] -fill | #2b2d30-1
 ```
 ````
 
-<img width="1594" height="975" alt="FreeBody-2026-12-06T15-18-24" src="https://github.com/user-attachments/assets/77cd42da-9216-4b3c-820d-3fa371784c6c" />
+<img  alt="FreeBody-2026-12-06T15-18-24" src="https://github.com/user-attachments/assets/77cd42da-9216-4b3c-820d-3fa371784c6c" />
 
 ````markdown
 ```graph
@@ -277,7 +277,7 @@ box[6.55, 1.5, 0.5, 0.55, 0.75, 4.6] -fill | #e8dec8-1
 box[6.55, 5.5, 0.5, 0.55, 0.75, 4.6] -fill | #e8dec8-1
 ```
 ````
-<img width="1575" height="1050" alt="FreeBody-2026-12-06T15-18-51" src="https://github.com/user-attachments/assets/d47170b6-e5f5-4cf7-b379-4e58af4a295a" />
+<img  alt="FreeBody-2026-12-06T15-18-51" src="https://github.com/user-attachments/assets/d47170b6-e5f5-4cf7-b379-4e58af4a295a" />
 
 ---
 
