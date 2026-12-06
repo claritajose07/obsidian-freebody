@@ -1,0 +1,24 @@
+.latex-grapher-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 16px 0;
+  background: var(--background-secondary);
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--background-modifier-border);
+}
+
+.latex-grapher-canvas {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  background: var(--background-primary);
+  border-radius: 4px;
+}
+
+.latex-grapher-caption {
+  font-size: 0.85em;
+  color: var(--text-muted);
+  margin-top: 8px;
+}
