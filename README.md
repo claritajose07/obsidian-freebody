@@ -206,6 +206,7 @@ sphere[9.4, -4.6, 0.55, 0.62] -fill | #2b2d30-1
 ````
 
 <img width="1594" height="975" alt="FreeBody-2026-12-06T15-18-24" src="https://github.com/user-attachments/assets/77cd42da-9216-4b3c-820d-3fa371784c6c" />
+
 ````markdown
 ```graph
 [840x560], z-15, 3d, nogrid, nonumber, noxyaxis
@@ -274,7 +275,6 @@ box[-6.55, 5.5, 0.5, 0.55, 0.75, 4.6] -fill | #e8dec8-1
 box[6.55, -2.5, 0.5, 0.55, 0.75, 4.6] -fill | #e8dec8-1
 box[6.55, 1.5, 0.5, 0.55, 0.75, 4.6] -fill | #e8dec8-1
 box[6.55, 5.5, 0.5, 0.55, 0.75, 4.6] -fill | #e8dec8-1
-
 ```
 ````
 <img width="1575" height="1050" alt="FreeBody-2026-12-06T15-18-51" src="https://github.com/user-attachments/assets/d47170b6-e5f5-4cf7-b379-4e58af4a295a" />
