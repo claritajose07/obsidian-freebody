@@ -71,6 +71,7 @@ load[P(J2, 30), P(J3, 30)]
 ```
 ````
 *(Tip: Click the top-right **Truss / Frame** pill or replace `truss[...]` with `frame[E=200000, A=4500, I=85000000]` to analyze rigid frames with tension-side bending moment diagrams!)*
+
 <img  alt="FreeBody-2026-12-06T15-10-22" src="https://github.com/user-attachments/assets/4951a1d3-48ec-44eb-a5f3-174bd506a4ae" />
 
 
