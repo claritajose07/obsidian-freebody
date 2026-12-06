@@ -1,7 +1,7 @@
 {
   "id": "freebody",
   "name": "FreeBody",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minAppVersion": "1.4.0",
   "description": "Interactive 2D/3D engineering free-body diagrams, structural analysis (NSCP 2015 RC & steel), hydraulics, and math graphing inside code blocks.",
   "author": "Clarita Jose",
