@@ -142,6 +142,8 @@ dim[0,-0.6 : 4,-0.6] -below
 z = sin(x) * cos(y) {-4<x<4, -4<y<4} | blue
 ```
 ````
+<img width="1313" height="713" alt="FreeBody-2026-12-06T15-22-28" src="https://github.com/user-attachments/assets/ef0d4965-1d28-4f72-b4f3-26fb7afba426" />
+
 
 ````markdown
 ```graph
