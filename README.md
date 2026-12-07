@@ -157,7 +157,7 @@ z = 4.0 - 1.35 * (abs(x + 0.25*y) + abs(0.85*y - 0.35*x) + 0.5*abs(abs(x + 0.25*
 z = -3.4 + 1.55 * (abs(x + 0.25*y) + abs(0.85*y - 0.35*x) + 0.5*abs(abs(x + 0.25*y) - abs(0.85*y - 0.35*x))) {-1.8<x<1.8, -1.8<y<1.8} | #4c1d95-1
 ```
 ````
-<img width="1313" height="900" alt="FreeBody-2026-12-06T15-51-15" src="https://github.com/user-attachments/assets/ab4a0ec1-ae2f-43de-907c-e29ffe3c0a16" />
+<img alt="FreeBody-2026-12-06T15-51-15" src="https://github.com/user-attachments/assets/ab4a0ec1-ae2f-43de-907c-e29ffe3c0a16" />
 
 
 
