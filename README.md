@@ -18,6 +18,9 @@ Designed for civil engineering students, CE board exam reviewees, and structural
 - **Full Mobile & Tablet Support:** Responsive touch controls, long-press editors, and collapsible tool drawers for desktop and mobile Obsidian vaults.
 
 ---
+## New Added (Latex -> Graph)
+
+https://github.com/user-attachments/assets/6209485a-cfc2-43de-a515-d841c04eb6bc
 
 ## Sample Blocks
 
