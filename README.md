@@ -20,7 +20,7 @@ Designed for civil engineering students, CE board exam reviewees, and structural
 ---
 ## New Added (Latex -> Graph)
 
-https://github.com/user-attachments/assets/6209485a-cfc2-43de-a515-d841c04eb6bc
+https://github.com/user-attachments/assets/6209485a-cfc2-43de-a515-d841c04eb6bc<uuid>
 
 ## Sample Blocks
 
