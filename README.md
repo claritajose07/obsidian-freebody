@@ -14,13 +14,17 @@ Designed for civil engineering students, CE board exam reviewees, and structural
   - **Reinforced Concrete (`beam[...]`, `col[...]`, `footing[...]`):** Whitney stress block, shear & torsion stirrup design, 3D rebar cages, P-M interaction diagrams, and isolated/wall/combined footings.
   - **Structural Steel (`purlin[...]`, `conn[...]`):** Roof purlin biaxial bending (with sagrods and wind increase) and eccentric bolted/welded connections (in-plane & out-of-plane).
 - **Hydraulics & Fluid Mechanics (`vessel[...]`):** Forced vortex paraboloids for open, closed, and conical rotating vessels in 2D and 3D.
+
+https://github.com/user-attachments/assets/10594309-2585-4295-a4f1-5130d02405d0
+
+
 - **Interactive Math, Calculus & 3D Graphing:** Explicit, implicit, polar, parametric sliders, shaded regions, tangent/normal lines, 3D surfaces (`z = f(x, y)`), marching-tetrahedra 3D implicit solids, and Platonic polyhedra.
 - **Full Mobile & Tablet Support:** Responsive touch controls, long-press editors, and collapsible tool drawers for desktop and mobile Obsidian vaults.
 
 ---
 ## New Added (Latex -> Graph)
 
-https://github.com/user-attachments/assets/6209485a-cfc2-43de-a515-d841c04eb6bc<uuid>
+https://github.com/user-attachments/assets/12fe3cd5-1fe1-4649-b0c8-fcb03c32f40f<uuid>
 
 ## Sample Blocks
 
